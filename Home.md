@@ -14,4 +14,4 @@ This breaks the hooks that in place and responsible for:
 * Versioning happens correctly, so backups exist and can be rolled back to.
 * Prose continues to function correctly.
 
-If this is your first time in the wiki, you probably want the [Management](https://github.com/shakna-israel/haddonRevamp/wiki/Management) page.
+If this is your first time in the wiki, you probably want the [Management](https://github.com/HaddonCommunityLearningCentre/HaddonCommunityLearningCentre.github.io/wiki/Management) page.
