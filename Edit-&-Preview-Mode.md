@@ -84,4 +84,4 @@ Metadata is very important.
 
 Prose can simply using it, thankfully.
 
-[Go here for managing Metadata.](https://github.com/shakna-israel/haddonRevamp/wiki/Metadata)
+[Go here for managing Metadata.](https://github.com/HaddonCommunityLearningCentre/HaddonCommunityLearningCentre.github.io/wiki/Metadata)
