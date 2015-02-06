@@ -104,6 +104,6 @@ If you want to create a gallery, you **must** fill in the next three boxes.
 
 ![Image Gallery Links](https://imgur.com/kWGENLm.jpg)
 
-Each of these names refers to an image in the [Image folder](https://github.com/shakna-israel/haddonRevamp/tree/gh-pages/assets/img).
+Each of these names refers to an image in the [Image folder](https://github.com/HaddonCommunityLearningCentre/HaddonCommunityLearningCentre.github.io/tree/master/assets/img).
 
 Copy the name **exactly** as you see it in that folder, it is **case-sensitive**.
