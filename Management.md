@@ -5,6 +5,18 @@ Prose allows you to browse all files, and make changes to it, in a near WYSIWYG 
 
 Once you have logged into Prose, you can click on files to access them.
 
-It has *two* modes.
+After logging in, you will need to find the right repository (or folder).
+
+To do so, on the right hand side, click the HaddonCommunityLearningCentre group.
+
+![Groups](https://imgur.com/jQp8JcQ.jpg)
+
+Then click the HaddonCommunityLearningCentre.github.io repository (or folder).
+
+![Repository])(https://imgur.com/NjrCkrZ.jpg)
+
+You are now in, and ready to use Prose.
+
+Prose has *two* modes.
 
 [*Edit Mode* and *Preview Mode*.](https://github.com/shakna-israel/haddonRevamp/wiki/Edit-&-Preview-Mode)
